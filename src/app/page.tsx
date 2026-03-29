@@ -531,10 +531,10 @@ export default function Home() {
               <IconBrandInstagram className="w-6 h-6 md:w-7 md:h-7 relative z-10 group-hover:scale-110 transition-transform duration-300" />
               <span className="relative z-10 tracking-wide">Instagram</span>
             </a>
-            
+
             {/* TIKTOK BUTTON */}
             <a
-              href="https://www.tiktok.com/@dronekita.purwokerto"
+              href="https://www.tiktok.com/@dronekita.pwt"
               target="_blank"
               rel="noopener noreferrer"
               className="group relative inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-4 md:py-5 bg-gradient-to-b from-neutral-800 to-black rounded-full text-white font-semibold text-base md:text-lg overflow-hidden shadow-[0_0_30px_rgba(37,244,238,0.2)] hover:shadow-[0_0_40px_rgba(254,44,85,0.4)] border-l-[3px] border-l-[#25F4EE] border-r-[3px] border-r-[#FE2C55] hover:-translate-y-1 transition-all duration-300"
